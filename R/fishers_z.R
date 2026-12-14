@@ -27,8 +27,8 @@ fishers_z = function(r,
   if(!is.null(n) & is.numeric(n)){
     if (n < 0) stop("Sample size must be a positive value.")
     se = 1/sqrt(n-3)
-    LB = z_val - stats::qnorm(alpha/2, lower.tail = F)
-    UB = z_val + stats::qnorm(alpha/2, lower.tail = F)
+    LB = z_val - se*stats::qnorm(alpha/2, lower.tail = F)
+    UB = z_val + se*stats::qnorm(alpha/2, lower.tail = F)
 
     if(return_se) {
       for_return = c(z_val, LB, UB, se)

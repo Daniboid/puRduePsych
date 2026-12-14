@@ -1,6 +1,6 @@
 Package: puRduePsych
 Title: Functions for the Department of Psychological Science at Purdue University
-Version: 0.0.241012
+Version: 0.0.261214
 Authors@R: 
     person(given = "Dani Larranaga",
            family = "McGough",
@@ -11,18 +11,18 @@ License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 Depends: 
-  R (>= 3.5.0), 
-  car (>= 3.1.0), 
-  interactions (>= 1.1.3), 
+  R (>= 4.6.1), 
+  car (>= 3.1.5), 
+  interactions (>= 1.3.0), 
   psych (>= 2.3.1), 
-  reghelper (>= 1.1.1), 
-  ggpubr (>= 0.6.0), 
-  foreach (>= 1.4.5),
+  reghelper (>= 1.1.2), 
+  ggpubr (>= 1.0.0), 
+  foreach (>= 1.5.2),
   doSNOW (>= 1.0.20),
-  lme4 (>= 1.1.2),
-  lmerTest (>= 3.1.3),
-  rlang (>= 1.1.4),
-  ggplot2 (>= 3.5.1),
-  arm (>= 1.13.0),
-  tidyr (>= 1.2.0)
-RoxygenNote: 7.3.2
+  lme4 (>= 2.1.0),
+  lmerTest (>= 3.2.1),
+  rlang (>= 1.3.0),
+  ggplot2 (>= 4.0.5),
+  arm (>= 1.15.4),
+  tidyr (>= 1.3.2)
+Config/roxygen2/version: 8.1.0
